@@ -1,0 +1,46 @@
+baseURL: https://eckardsmuts.com
+locale: en-za
+title: Eckard Smuts
+theme: ["PaperMod"]
+
+# Intro section configuration
+
+params:
+  homeInfoParams:
+    Title: Welcome to my thought space.
+    Content: I'm a scholar and teacher based in the Department of English at Stellenbosch University.
+      My [research interests](https://scholar.google.com/citations?hl=en&user=UHg5O34AAAAJ&view_op=list_works&sortby=pubdate) include the environmental humanities, Southern African literature, postcolonialism, and digital cultures.
+      From time to time I write short stories; you can read the most recently published one [here](https://johannesburgreviewofbooks.com/2025/12/15/new-short-fiction-the-fog-by-eckard-smuts/).
+      In my blog feed you will find bits and pieces—impressions, notes, ideas—that haven't yet found a home elsewhere.
+  socialIcons:
+    - name: email
+      url: mailto:eckards@sun.ac.za
+    - name: google-scholar
+      url: https://scholar.google.com/citations?user=UHg5O34AAAAJ&hl=en
+    - name: orcid
+      url: https://orcid.org/0000-0003-3764-5948
+    - name: bluesky
+      url: https://bsky.app/profile/esmuts.bsky.social
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+
+# Menu configuration
+
+menu:
+  main:
+    - identifier: research
+      name: research
+      url: /research/
+      weight: 10
+    - identifier: teaching
+      name: teaching
+      url: /teaching/
+      weight: 20
+    - identifier: fiction
+      name: fiction
+      url: /fiction/
+      weight: 30
+    - identifier: posts
+      name: posts
+      url: /posts/
+      weight: 40
