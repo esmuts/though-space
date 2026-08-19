@@ -1,4 +1,4 @@
 ---
-Title: Blog Archive
+Title: Post Archive
 draft: false
 ---
