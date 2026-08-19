@@ -2,29 +2,29 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://thought-space-sand.vercel.app/posts/</loc>
     <lastmod>2025-12-09T09:24:37+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://thought-space-sand.vercel.app/</loc>
     <lastmod>2025-12-09T09:24:37+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/dusklands-at-greatmore/</loc>
+    <loc>https://thought-space-sand.vercel.app/posts/dusklands-at-greatmore/</loc>
     <lastmod>2025-12-09T09:24:37+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/writing-retreat/</loc>
+    <loc>https://thought-space-sand.vercel.app/posts/writing-retreat/</loc>
     <lastmod>2025-07-06T09:32:40+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/ministry-for-the-future/</loc>
+    <loc>https://thought-space-sand.vercel.app/posts/ministry-for-the-future/</loc>
     <lastmod>2024-04-23T09:33:30+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://thought-space-sand.vercel.app/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/research/</loc>
+    <loc>https://thought-space-sand.vercel.app/research/</loc>
   </url><url>
-    <loc>http://localhost:1313/fiction/</loc>
+    <loc>https://thought-space-sand.vercel.app/fiction/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://thought-space-sand.vercel.app/tags/</loc>
   </url><url>
-    <loc>http://localhost:1313/teaching/</loc>
+    <loc>https://thought-space-sand.vercel.app/teaching/</loc>
   </url>
 </urlset>
