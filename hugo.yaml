@@ -7,11 +7,11 @@ theme: ["PaperMod"]
 
 params:
   homeInfoParams:
-    Title: Welcome to my thought space.
+    Title: Hi, I'm Eckard.
     Content: I'm a scholar and teacher based in the Department of English at Stellenbosch University.
       My [research interests](https://scholar.google.com/citations?hl=en&user=UHg5O34AAAAJ&view_op=list_works&sortby=pubdate) include the environmental humanities, Southern African literature, postcolonialism, and digital cultures.
-      From time to time I write short stories; you can read the most recently published one [here](https://johannesburgreviewofbooks.com/2025/12/15/new-short-fiction-the-fog-by-eckard-smuts/).
-      In my blog feed you will find bits and pieces—impressions, notes, ideas—that haven't yet found a home elsewhere.
+      From time to time I write short stories; you can read the most recent one [here](https://johannesburgreviewofbooks.com/2025/12/15/new-short-fiction-the-fog-by-eckard-smuts/).
+      In my blog feed you'll find bits and pieces—impressions, notes, ideas—that haven't yet found a home elsewhere.
   socialIcons:
     - name: email
       url: mailto:eckards@sun.ac.za
